@@ -2,4 +2,4 @@
 
 Welcome to the Systemvetardagen site Wiki!
 
-# [Design](https://github.com/Systemvetardagen/systemvetardagen.se/wiki/Home/Design)
+# [Website Design](https://github.com/Systemvetardagen/systemvetardagen.se/wiki/Website-Design)
