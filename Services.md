@@ -1,3 +1,5 @@
+If you need access to any of these accounts you should ask the IT Manager of DISK for login credentials.
+
 ## Github
 Git tool for version control.
 
@@ -7,7 +9,7 @@ Hosting Site
 ## Cloudflare
 Worker that handles requests to send emails through the contact form.
 
-## Mailgun
+## Sendgrid
 Sends the messages from the contact form as emails to the systemvetardagen email address.
 
 ## Loopia
