@@ -1,0 +1,1 @@
+The code review for SvD 2023 has consisted of the leader of the project reviewing each request to merge to the master branch. If the group leader finds suitable reviewers in the team they can be added as reviewers.
