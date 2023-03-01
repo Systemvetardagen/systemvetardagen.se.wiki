@@ -16,10 +16,13 @@ snake_case (e.g. "contact_info")
 
 # File names
 ## Vue page files
-camelCase (e.g. oldCatalog)
+camelCase (e.g. oldCatalog.vue)
 
 ## Component files
-PascalCase (e.g. CompanyCard)
+PascalCase (e.g. CompanyCard.vue)
+
+## Markdown files
+kebab-case (e.g. special-directories.md)
 
 
 # Issues
